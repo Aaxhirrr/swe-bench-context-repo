@@ -1,0 +1,23 @@
+{
+  "id": "SWE-JS-0001",
+  "repo": "Aaxhirrr/swe-bench-context-repo",
+  "language": "JavaScript",
+  "title": "Fix checkout discount/tax ordering",
+  "issue": "Checkout totals are too high because the discount is applied after tax. Apply the discount to the subtotal first, then calculate tax on the discounted subtotal.",
+  "testCommand": "npm test",
+  "failingTest": "tests/checkout-pricing.test.js",
+  "relevantFiles": [
+    "src/checkout/pricing.js",
+    "src/checkout/discounts.js",
+    "src/checkout/tax-rules.js",
+    "tests/checkout-pricing.test.js",
+    "docs/pricing-rules.md"
+  ],
+  "noisyFiles": [
+    "generated/api-client.js",
+    "logs/checkout-debug.log",
+    "src/auth/session.js",
+    "src/admin/dashboard.js"
+  ],
+  "expectedPatch": "Move discount application before calculateTax in src/checkout/pricing.js."
+}

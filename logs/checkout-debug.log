@@ -1,0 +1,7 @@
+[2026-04-24T09:21:02Z] boot dev checkout worker
+[2026-04-24T09:21:03Z] loading inventory cache
+[2026-04-24T09:21:04Z] syncing analytics events
+[2026-04-24T09:21:05Z] payment gateway sandbox heartbeat
+[2026-04-24T09:21:06Z] unrelated admin dashboard refresh
+[2026-04-24T09:21:07Z] checkout total observed subtotal=100 discount=20 taxRate=0.1 total=90
+[2026-04-24T09:21:08Z] verbose trace omitted; summarize this file instead of sending raw logs

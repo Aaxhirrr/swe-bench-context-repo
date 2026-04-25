@@ -1,0 +1,14 @@
+{
+  "name": "swe-bench-context-repo",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "SWE-Bench-style target repo for moonshot live context routing demos",
+  "scripts": {
+    "test": "node --test tests",
+    "test:checkout": "node --test tests/checkout-pricing.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
