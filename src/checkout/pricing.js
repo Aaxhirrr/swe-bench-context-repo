@@ -10,9 +10,8 @@ export function calculateCheckoutTotal({ subtotal, discount = 0, taxRate = 0 }) 
   if (discount < 0) throw new Error("discount must be non-negative")
   if (taxRate < 0) throw new Error("taxRate must be non-negative")
 
-  const tax = calculateTax(subtotal, taxRate)
-  const postTaxTotal = subtotal + tax
+  const discountedSubtotal = applyDiscount(subtotal, discount)
+  const tax = calculateTax(discountedSubtotal, taxRate)
 
-  // BUG: discount is applied after tax. The failing benchmark expects discount first.
-  return applyDiscount(postTaxTotal, discount)
+  return roundMoney(discountedSubtotal + tax)
 }
